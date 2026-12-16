@@ -33,7 +33,7 @@
     "homepage": "https://github.com/solo-swe/loro-codemirror",
     "repository": {
         "type": "git",
-        "url": "https://github.com/solo-swe/loro-codemirror.git"
+        "url": "git+https://github.com/solo-swe/loro-codemirror.git"
     },
     "peerDependencies": {
         "@codemirror/state": "^6.0.0",
