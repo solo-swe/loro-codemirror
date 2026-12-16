@@ -1,5 +1,10 @@
 # Codemirror Binding for Loro
 
+> This is solo-swe's fork of [`loro-dev/loro-codemirror`](https://github.com/loro-dev/loro-codemirror), published as
+> [`@solo-swe/loro-codemirror`](https://www.npmjs.com/package/@solo-swe/loro-codemirror). It is upstream's code with
+> regression tests for upstream's fixes #19 and #23, released before upstream releases them. Fixes go upstream as pull
+> requests. MIT licensed, as upstream ([LICENSE](LICENSE)).
+
 - Sync document state with Loro
 - Sync cursors with Loro's Awareness and
   [Cursor](https://loro.dev/docs/tutorial/cursor)
@@ -10,7 +15,7 @@
 ```ts
 import { EditorState } from "@codemirror/state";
 import { EditorView } from "@codemirror/view";
-import { LoroExtensions } from "loro-codemirror";
+import { LoroExtensions } from "@solo-swe/loro-codemirror";
 import { EphemeralStore, LoroDoc, UndoManager } from "loro-crdt";
 
 const doc = new LoroDoc();

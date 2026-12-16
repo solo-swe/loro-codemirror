@@ -1,7 +1,7 @@
 {
-    "name": "loro-codemirror",
+    "name": "@solo-swe/loro-codemirror",
     "version": "0.4.0",
-    "description": "A CodeMirror plugin for loro",
+    "description": "A CodeMirror plugin for loro (solo-swe's fork of loro-dev/loro-codemirror)",
     "type": "module",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
@@ -11,7 +11,14 @@
             "default": "./dist/index.js"
         }
     },
+    "files": [
+        "dist"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
     "scripts": {
+        "prepack": "tsc",
         "build": "tsc",
         "dev": "tsc --watch",
         "typecheck": "tsc --noEmit",
@@ -23,10 +30,10 @@
     ],
     "author": "leon7hao",
     "license": "MIT",
-    "homepage": "https://github.com/loro-dev/loro-codemirror",
+    "homepage": "https://github.com/solo-swe/loro-codemirror",
     "repository": {
         "type": "git",
-        "url": "https://github.com/loro-dev/loro-codemirror.git"
+        "url": "https://github.com/solo-swe/loro-codemirror.git"
     },
     "peerDependencies": {
         "@codemirror/state": "^6.0.0",
